@@ -1,0 +1,1 @@
+## Être capable d'utiliser les réponses de l'IA au format JSON pour plus de structure
